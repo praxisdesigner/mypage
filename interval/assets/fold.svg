@@ -1,0 +1,16 @@
+<svg width="600" height="800" viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg">
+<title>Fold study</title>
+<rect width="600" height="800" fill="#1d201d"/>
+<g transform="translate(0 -6)">
+<path fill="#101310" d="M78 320 400 132 557 533 200 715Z"/>
+<path fill="#eceee7" d="M62 289 385 102 540 506 189 686Z"/>
+<path fill="#889183" d="M62 289 257 413 189 686Z"/>
+<path fill="#fdfef9" d="M62 289 385 102 257 413Z"/>
+<path fill="#c0c6b9" d="M385 102 540 506 257 413Z"/>
+<path fill="#51584d" d="M189 686 257 413 540 506Z"/>
+<path fill="#d9ec68" d="M189 686 257 413 453 350Z"/>
+<path fill="#f1f6e9" d="M257 413 385 102 453 350Z"/>
+<path fill="#a3b241" d="M453 350 540 506 382 440Z"/>
+<path stroke="#252924" stroke-width="1.4" d="M62 289 257 413 453 350 189 686" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg width="600" height="800" viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg">
+<title>Reflection study</title>
+<rect width="600" height="800" fill="#e5e8e4"/>
+<circle cx="300" cy="241" r="142" fill="#223831"/>
+<rect y="402" width="600" height="398" fill="#253932"/>
+<path stroke="#d9ec68" d="M0 394H600" stroke-width="2"/>
+<path fill="#e5e8e4" d="M282.3 420.5h52.7l-5.7 4.2H281.3Z"/>
+<path fill="#e5e8e4" d="M233.4 427.2h96.8l6.0 3.1H238.7Z"/>
+<path fill="#e5e8e4" d="M238.2 432.2h122.9l-6.2 5.4H245.0Z"/>
+<path fill="#e5e8e4" d="M222.0 440.7h142.3l6.5 4.7H224.0Z"/>
+<path fill="#e5e8e4" d="M223.3 448.1h176.1l-6.8 3.4H218.7Z"/>
+<path fill="#e5e8e4" d="M199.0 453.6h195.0l7.1 5.7H192.1Z"/>
+<path fill="#e5e8e4" d="M225.9 462.6h179.0l-7.4 5.1H223.0Z"/>
+<path fill="#e5e8e4" d="M200.7 470.7h222.7l7.7 3.8H204.5Z"/>
+<path fill="#e5e8e4" d="M154.9 476.7h250.1l-8.0 6.0H161.9Z"/>
+<path fill="#e5e8e4" d="M218.8 486.3h207.2l8.4 5.5H222.5Z"/>
+<path fill="#e5e8e4" d="M132.5 495.1h247.7l-8.7 4.1H129.6Z"/>
+<path fill="#e5e8e4" d="M161.6 501.6h286.5l9.0 6.3H154.7Z"/>
+<path fill="#e5e8e4" d="M181.5 511.6h237.7l-9.4 6.0H177.0Z"/>
+<path fill="#e5e8e4" d="M172.5 521.1h262.5l9.8 4.5H174.5Z"/>
+<path fill="#e5e8e4" d="M151.1 528.2h298.1l-10.0 6.6H157.8Z"/>
+<path fill="#e5e8e4" d="M206.7 538.7h266.3l10.5 6.4H212.0Z"/>
+<path fill="#e5e8e4" d="M170.3 548.8h278.0l-10.9 4.8H169.3Z"/>
+<path fill="#e5e8e4" d="M105.1 556.4h287.9l11.2 6.9H98.7Z"/>
+<path fill="#e5e8e4" d="M208.6 567.4h280.6l-11.6 6.8H202.7Z"/>
+<path fill="#e5e8e4" d="M92.7 578.3h295.2l12.1 5.2H92.8Z"/>
+<path fill="#e5e8e4" d="M155.6 586.4h267.5l-12.4 7.2H161.6Z"/>
+<path fill="#e5e8e4" d="M164.0 597.9h272.3l12.8 7.3H170.3Z"/>
+<path fill="#e5e8e4" d="M187.7 609.4h302.4l-13.3 5.5H188.7Z"/>
+<path fill="#e5e8e4" d="M171.5 618.2h246.6l13.6 7.5H166.2Z"/>
+<path fill="#e5e8e4" d="M195.0 630.1h243.0l-14.1 7.7H188.3Z"/>
+<path fill="#e5e8e4" d="M214.0 642.3h282.2l14.6 5.9H212.1Z"/>
+<path fill="#e5e8e4" d="M117.1 651.6h221.6l-15.0 7.8H121.8Z"/>
+<path fill="#e5e8e4" d="M214.7 663.9h198.5l15.5 8.1H221.6Z"/>
+<path fill="#e5e8e4" d="M137.6 676.8h220.2l-16.0 6.2H140.4Z"/>
+<path fill="#e5e8e4" d="M233.4 686.7h169.7l16.4 8.1H229.5Z"/>
+<path fill="#e5e8e4" d="M193.3 699.5h125.7l-16.9 8.5H186.3Z"/>
+<path fill="#e5e8e4" d="M331.3 713.1h77.1l17.4 6.6H327.6Z"/>
+</svg>
