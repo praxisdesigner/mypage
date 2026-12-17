@@ -47,3 +47,29 @@ if (dialog) {
     opener.focus({ preventScroll: true });
   });
 }
+
+// A failed thumbnail must not break navigation or leave a dead zoom control.
+for (const image of document.querySelectorAll('main img')) {
+  const zoom = image.closest('.zoom-open');
+  let notice;
+  function syncArtwork() {
+    const failed = image.complete && !image.naturalWidth;
+    image.hidden = failed;
+    if (zoom) zoom.disabled = failed;
+    if (!failed) {
+      notice?.remove();
+      notice = null;
+      return;
+    }
+    if (!notice) {
+      notice = document.createElement('span');
+      notice.className = 'art-fallback';
+      notice.setAttribute('role', 'status');
+      image.after(notice);
+    }
+    notice.textContent = '작품 이미지를 불러오지 못했습니다. ' + image.alt;
+  }
+  image.addEventListener('error', syncArtwork);
+  image.addEventListener('load', syncArtwork);
+  if (image.complete) syncArtwork();
+}
